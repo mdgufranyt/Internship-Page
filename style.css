@@ -1,0 +1,109 @@
+/* Basic reset and font setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f6; /* Light gray background */
+    color: #333;
+    padding: 40px 20px;
+}
+
+/* Page container for alignment */
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Title section styling */
+.title-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.company-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    /* Color inspired by the logo */
+    color: #e54d66; 
+}
+
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: #555;
+    margin-top: -10px;
+}
+
+/* Responsive grid for the cards */
+.internship-grid {
+    display: grid;
+    /* Creates 2 columns on medium screens, 1 on small, 4 on large */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Individual card styling */
+.internship-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    /* Subtle shadow for a "floating" effect */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    /* Smooth transition for hover effects */
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Stunning hover effect */
+.internship-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.internship-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #d93a54; /* Main accent color */
+    margin-bottom: 20px;
+}
+
+.internship-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+    /* Ensures card content aligns even if text length varies */
+    flex-grow: 1; 
+}
+
+.internship-card li {
+    font-size: 0.95rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.internship-card li strong {
+    font-weight: 600;
+    color: #222;
+    margin-right: 8px;
+}
+
+/* Button styling */
+.details-btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #e54d66; /* Matching accent color */
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.details-btn:hover {
+    background-color: #d93a54; /* Darker shade on hover */
+}
